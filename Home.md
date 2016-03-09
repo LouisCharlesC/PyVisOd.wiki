@@ -5,7 +5,7 @@ The following simply lists remarks I have about the different modules, mostly fo
 # Contents
 * [InputGrabber]
 * [GUI]
-* [[Octree|Octree]]
-* [Odom]
+* [[Octree]]
+* [[Odom]]
 * [utils]
-* [[Map|Map]]
+* [[Map]]
